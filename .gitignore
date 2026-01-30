@@ -1,0 +1,26 @@
+# ===== Python =====
+.venv/
+__pycache__/
+*.pyc
+
+# ===== Node / MERN =====
+node_modules/
+
+# ===== ML / Data =====
+data/
+dataset/
+datasets/
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npz
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== OS =====
+.DS_Store
+
